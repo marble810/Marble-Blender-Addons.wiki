@@ -1,7 +1,7 @@
 # Marble Quick Menu
 - Collect all the frequently used scripts in one place, and you can create your own submodules and add it into the menu.
 ---
-## Currently Avaliable Submodules
+## Currently Available Submodules
 
 ### Objects
 
