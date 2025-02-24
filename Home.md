@@ -16,8 +16,9 @@ Now you can enable addons in Edit > Preferences > Add-ons.
 
 ---
 ## Currently Available Addons
-### Marble Quick Menu
+### [https://github.com/kzkt/Marble-Blender-Addons/wiki/Marble-Quick-Menu](Marble Quick Menu)
 - Collect all the frequently used scripts in one place, and you can create your own submodules and add it into the menu.
+
 
 ---
 ## Remote Repository
